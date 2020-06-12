@@ -36,9 +36,9 @@ At the moment, only Clang 9.x built from source works with ROSE develop branch.
 
 ```bash
 # These three locations should be modified accordingly.
-export LLVM_SRC=$HOME/Porjects/llvm9/llvm_src
-export LLVM_PATH=$HOME/Porjects/llvm9/llvm_install
-export LLVM_BUILD=$HOME/Porjects/llvm9/llvm_build
+export LLVM_SRC=$HOME/Projects/llvm9/llvm_src
+export LLVM_PATH=$HOME/Projects/llvm9/llvm_install
+export LLVM_BUILD=$HOME/Projects/llvm9/llvm_build
 
 mkdir -p $LLVM_SRC
 mkdir -p $LLVM_PATH
@@ -68,8 +68,8 @@ We could build the latest Boost from source. Boost 1.65 coming from Ubuntu offic
 ### Install from source
 
 ```bash
-export BOOST_SRC=$HOME/Porjects/boost/boost_src
-export BOOST_PATH=$HOME/Porjects/boost/boost_install
+export BOOST_SRC=$HOME/Projects/boost/boost_src
+export BOOST_PATH=$HOME/Projects/boost/boost_install
 
 mkdir -p $BOOST_PATH
 cd $BOOST_PATH/..
@@ -94,9 +94,9 @@ Please make sure the environment variables are set as shown above.
 
 ```bash
 # Setup environment
-export ROSE_SRC=$HOME/Porjects/rose/rose_src
-export ROSE_PATH=$HOME/Porjects/rose/rose_install
-export ROSE_BUILD=$HOME/Porjects/rose/rose_build
+export ROSE_SRC=$HOME/Projects/rose/rose_src
+export ROSE_PATH=$HOME/Projects/rose/rose_install
+export ROSE_BUILD=$HOME/Projects/rose/rose_build
 export PATH=$ROSE_PATH/bin:$PATH
 export LD_LIBRARY_PATH=$ROSE_PATH/lib:$LD_LIBRARY_PATH
 export LIBRARY_PATH=$ROSE_PATH/lib:$LIBRARY_PATH
@@ -123,6 +123,7 @@ In this image, Clang 9.x, Boost 1.65 and ROSE are installed and ready for use. I
 
 ```bash
 docker pull ouankou/rose:clang-develop
+docker run -it ouankou/rose:clang-develop bash
 ```
 
 The dockerfile can be found here.
@@ -134,6 +135,7 @@ Only Clang 9.x and Boost 1.65 are installed. User could download ROSE source and
 
 ```bash
 docker pull ouankou/rose:clang-base
+docker run -it ouankou/rose:clang-base bash
 ```
 
 The dockerfile can be found here.
