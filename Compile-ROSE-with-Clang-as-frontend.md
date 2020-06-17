@@ -34,7 +34,7 @@ sudo apt install -y \
 
 # 2. Install Clang/LLVM
 
-At the moment, only Clang 9.x built from source works with ROSE develop branch.
+At the moment, only Clang 9.x built from source works with ROSE develop branch. The support of Clang 10.x is work-in-progress.
 
 ```bash
 # These three locations should be modified accordingly.
