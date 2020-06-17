@@ -25,6 +25,8 @@ sudo apt install -y \
     libtinfo-dev \
     libtool \
     ninja-build \
+    python-pip \
+    util-linux \
     vim \
     wget \
     zlib1g-dev
